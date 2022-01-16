@@ -1,3 +1,4 @@
+
 # WORK IN PROGRESS!
 This is a reference/guide that covers reverse engineering a DDON packet format (via transferring symbols from an old debug version of the game).
 
@@ -147,14 +148,62 @@ After the appropriate type is set, we can now see each field name:
 
 ![image](https://user-images.githubusercontent.com/8594162/149644930-d9f3238d-24b0-4426-ad2a-071a2c5b1224.png)
 
+Then we can copy over the field & function names as appropriate (again -- educated guesses based on the datatype sizes and order. If a field was added, removed, or had it's data type changed, these would not align perfectly like this).
+
+![image](https://user-images.githubusercontent.com/8594162/149645161-71855762-3f8a-4d55-99ba-4fcda76d4cfe.png)
+
+Now that we have the fields for the `CDataStageInfo` figured out, we repeat the same process for the sub-entity `CDataStageAttribute`:
+![image](https://user-images.githubusercontent.com/8594162/149645239-186b209f-4ced-4d4f-b331-259730990775.png)
+Oh no! We've run into an issue, the PC version has 11 bools, while the PS4 version only had 9. How do we know which field is which?
+**We cant.**
+This is one of the many scenarios in which something has changed in the netcode, but we cannot easily transfer symbols between the two. For now, we will just note that the PC version has 11 bools, and document the possible names from the PS4 client. Later on, we can manually try each bool and figure out why functionality it causes the client to take, and work from there.
 
 
+### Bringing it all together.
+After transferring the symbols (where possible) from the PS4 client, we can now note down the exact format (field sizes and order) for the PC client:
 
+```cpp
+typedef struct {
+	uint32 Error;
+	uint32 Result;
+	List<CDataStageInfo>  StageInfoList;
+} S2C_STAGE_GET_STAGE_LIST_RES;
 
+typedef struct {
+	uint32 ID;
+	uint32 StageNo;
+	uint32 RandomStageGroupID;
+	uint32 Type;
+	CDataStageAttribute StageAttribute;
+	bool IsAutoSetBloodEnemy;
+} CDataStageInfo;
 
+typedef struct {
+	/*
+	Changed since PS4, unable to know where bools were added in the struct.
+	Possible names:
+		IsSolo
+		IsEnablePartyFunc 
+		IsAdventureCountKeep 
+		IsEnableCraft 
+		IsEnableStorage 
+		IsEnableStorageInCharge 
+		IsNotSessionReturn 
+		IsEnableBaggage 
+		IsClanBase
+	*/
+	bool unk0;
+	bool unk1;
+	bool unk2;
+	bool unk3;
+	bool unk4;
+	bool unk5;
+	bool unk6;
+	bool unk7;
+	bool unk8;
+	bool unk9;
+	bool unk10;
+} CDataStageAttribute;
+```
 
-
-
-
-
-
+Each of these structs should then be converted into a Entity serializer struct/class at [Arrowgene.Ddon.Shared/Entity/Structure](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/tree/master/Arrowgene.Ddon.Shared/Entity/Structure) and then registered within [Arrowgene.Ddon.Shared/Entity/EntitySerializer.cs](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/blob/master/Arrowgene.Ddon.Shared/Entity/EntitySerializer.cs).
