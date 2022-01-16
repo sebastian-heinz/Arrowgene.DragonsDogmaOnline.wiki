@@ -45,7 +45,7 @@ CPacket::ReadBuffer => 0x008BC750
 ```
 **NOTE:** These were what I named the functions in my IDB before the debug symbols were found.
 
-Spend a moment to understand and take note of how these functions work, as you will need to RE many other type-specific reader functions. Using `CPacket::Read4byte ` as an example:
+Spend a moment to understand and take note of how these functions work, as you will need to RE many other type-specific reader functions. Using `CPacket::Read4byte` as an example:
 ![image](https://user-images.githubusercontent.com/8594162/149642906-bd47826c-2397-48d5-a987-70fc47622516.png)
 The first argument is the class instance `this` pointer, and should be typed to `CPacket*`. The second argument is the output pointer:
 ![image](https://user-images.githubusercontent.com/8594162/149642964-bc0c63ba-2b6a-4eb8-a75b-f45b33e87ac5.png)
