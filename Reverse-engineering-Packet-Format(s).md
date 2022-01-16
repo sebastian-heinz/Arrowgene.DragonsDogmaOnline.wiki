@@ -5,9 +5,8 @@ This is a reference/guide that covers reverse engineering a DDON packet format (
 2. [PS4 module loader IDA plugin](https://github.com/SocraticBliss/ps4_module_loader)
 3. Dumped/unpacked version of the PC client (v03.04.007)
 4. Debug PS4 client (v02020005) [2016-12-21]
-5. A binary dump of the packet (via decrypted pcaps)
 
-In addition, this document expects existing knowledge/experience with reverse engineer and IDA.
+In addition, this document expects existing knowledge/experience with reverse engineering and IDA.
 	
 ## Setup
 ### IDA analysis -- PS4 client
@@ -44,7 +43,7 @@ CPacket::ReadBuffer => 0x008BC750
 ```
 **NOTE:** These were what I named the functions in my IDB before the debug symbols were found.
 
-Spend a moment to understand and take note of how these functions work, as you will need to RE many other type-specific reader functions. Using `CPacket::Read4byte` as an example:
+Spend a moment to understand and take note of how these functions work, as you might need to RE many other type-specific reader functions. Using `CPacket::Read4byte` as an example:
 
 ![image](https://user-images.githubusercontent.com/8594162/149642906-bd47826c-2397-48d5-a987-70fc47622516.png)
 
@@ -69,7 +68,7 @@ In this example, we will use be reverse engineering `S2C_STAGE_GET_STAGE_LIST_RE
 
 ![image](https://user-images.githubusercontent.com/8594162/149643406-b7739196-1955-49b1-9a6a-1b3d7066361b.png)
 
-As this is a game server packet (`S2C` not `L2C`), this handler is a member method of the `cSeedGameSvConnection`, so called `cSeedGameSvConnection::OnPacket_S2C_STAGE_GET_STAGE_LIST_RES`.
+As this is a game server packet (`S2C` not `L2C`), this handler is a member method of the `cSeedGameSvConnection`, so I've called it `cSeedGameSvConnection::OnPacket_S2C_STAGE_GET_STAGE_LIST_RES`.
 
 The first function argument is the `this` pointer, second argument is the `CPacket* packetReader`. Like such:
 
@@ -136,7 +135,7 @@ This is due to function inlining. The single function call on the PC client has 
 
 ![image](https://user-images.githubusercontent.com/8594162/149644748-31b3e948-53fd-48bc-a04b-1750c3e18a11.png)
 
-We now know that the PC function (`sub_77A130`) is used to read a single `CDataStageInfo` entity, and name is at such (`CPacket::Read_CDataStageInfo`) .
+We now know that the PC function (`sub_77A130`) is used to read a single `CDataStageInfo` entity, and name it as such (`CPacket::Read_CDataStageInfo`) .
 
 On the PS4 side, we now want to get symbols to determine what these fields actually represent. To do so, we simply need to change the type of the allocated `CDataStageInfo` memory. Click on the output variable of the `operator_new` call, press the `y` hotkey and enter the type `CDataStageInfo*`:
 
