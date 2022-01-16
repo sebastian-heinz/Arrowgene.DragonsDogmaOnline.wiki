@@ -1,4 +1,3 @@
-# Reverse engineering Packet Format(s)
 # WORK IN PROGRESS!
 This is a short guide that covers reverse engineering a DDON packet format (via transferring symbols from an old debug version of the game).
 
