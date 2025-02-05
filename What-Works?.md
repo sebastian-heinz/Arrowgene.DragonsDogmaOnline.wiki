@@ -89,6 +89,7 @@ More detailed information can be found in the [content tracker](https://github.c
 | ❌     | Quick Party                  |
 | ✔️     | Recruitment Board            |
 | ❌     | Reward Mission               |
+| ✅     | Revival Power                |
 | ✔️     | Season 1.x Orb Tree          | Some upgrades don't do anything
 | ❌     | Season 2.x Orb Tree          |
 | ❌     | Season 3.x Orb Tree          |
