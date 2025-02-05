@@ -2,19 +2,91 @@
 
 This page keeps track of what content implemented and not implemented in the emulated server.
 
+More detailed information can be found in the [content tracker](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/issues/686).
+
 | Mark | Description |
 |:----:|:------------|
 | ✅  | Retail Accurate
 | ✔️  | Approximation of Retail
 | ⚠️  | Partially Implemented (Playable)
 | 🚧  | In Development (Not Playable)
+| ⛔ | Partially Implemented (Unplayable/Broken)
 | ❌  | Unimplemented
 | ❔   | Status Unknown
 
+## Jobs (Vocations)
+
+| Status | Name                         | Comments    |
+|:------:|:-----------------------------|:------------|
+| ✔️    | Alchemist
+| ✔️    | Element Archer
+| ✔️    | Fighter
+| ✔️    | High Scepter
+| ✔️    | Hunter
+| ✔️    | Priest
+| ✔️    | Seeker
+| ✔️    | Shield Sage
+| ✔️    | Sorcerer
+| ✔️    | Spirit Lancer               | Some reports of party healing skills not working 100% of the time
+| ✔️    | Warrior
+
+> [!NOTE]
+> All jobs are playable and all skills work. Due to the fact Job Masters and the Season 2.x and 3.x orb trees are not implemented, skill progression is not accurate to retail at all. By this, we mean that a job has access to all abilities and skills once the required level is reached without performing the additional steps to unlock those skills.
+
+## Systems
+
+| Status | Name                         | Comments    |
+|:------:|:-----------------------------|:------------|
+| ✔️     | Appraisal                    |
+| ❌     | Achievements                 |
+| 🚧     | Area Rank                    | [PR #671](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/671)
+| ✔️     | Character Creation           |
+| ✔️     | Crafting                     | Some recipes are unknown. Crafting is instant.
+| ⚠️     | Clan                         |
+| ⚠️     | Clan House                   |
+| ✔️     | Combat                       | Some desync issues in party occasionally
+| ❌     | Contents Released            | All unlocks are of endgame player currently
+| ❌     | Dragon Abilities             |
+| ❌     | Emblem                       |
+| ✔️     | Equipment Color              |
+| ✔️     | Equipment Crests             |
+| ❌     | Equipment Disassembly        |
+| ✔️     | Equipment Enhancement        |
+| ✔️     | Equipment Quality            |
+| 🚧     | Equipment Presets            | [PR #590](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/590)
+| 🚧     | Gacha                        | [PR #644](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/644)
+| ⚠️     | GP Courses                   | Implemented as server wide buff instead of per player
+| ✔️     | Inventory Management         | Players start with all inventory slots unlocked
+| ❌     | Job Masters                  |
+| ❌     | Job Training                 |
+| ✔️     | Leveling                     |
+| ⚠️     | Learn Custom Skill           | Season 2.x and 3.x Orb tree not implemented. Job training not implemented.
+| ⚠️     | Learn Core Skill             | Season 2.x and 3.x Orb tree not implemented. Job training not implemented.
+| ✔️     | Learn Augment                | 
+| ❌     | Mandragora                   |
+| ⚠️     | My Room                      |
+| ⚠️     | Party                        |
+| ✔️     | Pawns (player)               |
+| ⚠️     | Pawns (hired)                |
+| ⚠️     | Pawn Rescue                  | Mechanic works but dungeon doesn't scale
+| ✔️     | Player Death                 | Weakness is lost on relog
+| ❌     | Premium Shop                 |
+| ⚠️     | Quests                       |
+| ⚠️     | Quests in Party              |
+| ✔️     | Season 1.x Orb Tree          | Some upgrades don't do anything
+| ❌     | Season 2.x Orb Tree          |
+| ❌     | Season 3.x Orb Tree          |
+| ✔️     | Shops                        |
+| ✔️     | Storage                      |
+| ✅     | Teleport (Rift Crystals)     |
+
 ## Quests
 
-| Status | Name                         | Description |
+| Status | Name                         |  Comments   |
 |:------:|:-----------------------------|:------------|
+| ✔️     | Clan Board Quests            |
+| ❌     | Pawn Expeditions             |
+| ❔      | Personal Quests              | System exists but few are implemented
 | ✔️     | Season 1.x Main story Quests |
 | ✔️     | Season 2.x Main Story Quests |
 | ❌     | Season 3.x Main Story Quests |
@@ -24,16 +96,22 @@ This page keeps track of what content implemented and not implemented in the emu
 | ✔️     | Season 1.x Board Quests      | Rewards are not retail accurate
 | ✔️     | Season 2.x Board Quests      | Rewards are not retail accurate
 | ❌     | Season 3.x Board Quests      |
-| ❔     | Personal Quests               | System exists but few are implemented
-| ❌     | Wild Hunt Quests             | Can be defined but unique systems not implemented
+| ⚠️     | Seasonal Events              | Implemented as personal quests but are a bit wonky
 | ❌     | Substory Quests              |
-| ⚠️     | Seasonal Events              | Implemented as personal quests but are a but wonky
+| ❔      | Time Limited Quests          | Might be proper category for "Seasonal Events"?
+| ❌     | Tutorial Quests              |
+| 🚧     | Wild Hunt Quests             | Can be defined and completed but unique systems not implemented
+| ❌     | World Manage Quests          | Special Quests which control world state (currently world state is of endgame player)
 
 ## Endgame Content
 
-| Status | Name                         | Description |
+| Status | Name                         |  Comments   |
 |:------:|:-----------------------------|:------------|
+| ⚠️    | Bitterblack Maze              | [Bitterblack Maze Tracker #477](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/issues/477)
+| ⚠️    | Bonus Dungeon                 | Dungeon Scaling not implemented
+| ❌    | Clan Extreme Missions EXM     | System works, but none implemented
+| ⚠️    | Epitaph Road                  | [Epitaph Road Tracker #683](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/issues/683)
 | ⚠️    | Extreme Missions (EXM)        | System works, but only a handful of quests are implemented
-| ⚠️    | Bitterblack Maze              | [Issue #477](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/issues/477)
-| ⚠️    | Epitaph Road                  | [Issue #683](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/issues/683)
+| ❌    | Grand Missions                | Replaced by EXM, but client files seem to exist still
 | ❌    | War Mission                   |
+
