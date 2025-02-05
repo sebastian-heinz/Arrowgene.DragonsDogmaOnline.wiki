@@ -48,7 +48,7 @@ More detailed information can be found in the [content tracker](https://github.c
 | ⚠️     | Clan House                   |
 | ✔️     | Combat                       | Some desync issues in party occasionally
 | ✔️     | Community List (Friends)     |
-| ❌     | Contents Released            | All unlocks are of endgame player currently
+| ❌     | Contents Released (Unlocks)  | All unlocks are of endgame player currently
 | ❌     | Dragon Abilities             |
 | ❌     | Emblem                       |
 | ⚠️     | Enemy Drops                  |
