@@ -109,7 +109,7 @@ More detailed information can be found in the [content tracker](https://github.c
 |:------:|:-----------------------------|:------------|
 | ⚠️    | Bitterblack Maze              | [Bitterblack Maze Tracker #477](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/issues/477)
 | ⚠️    | Bonus Dungeon                 | Dungeon Scaling not implemented
-| ❌    | Clan Extreme Missions EXM     | System works, but none implemented
+| ❌    | Clan Extreme Missions (EXM)   | System works, but none implemented
 | ⚠️    | Epitaph Road                  | [Epitaph Road Tracker #683](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/issues/683)
 | ⚠️    | Extreme Missions (EXM)        | System works, but only a handful of quests are implemented
 | ❌    | Grand Missions                | Replaced by EXM, but client files seem to exist still
