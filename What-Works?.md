@@ -70,11 +70,11 @@ More detailed information can be found in the [content tracker](https://github.c
 | ❌     | Job Masters                  |
 | ❌     | Job Training                 |
 | ❌     | Large Delivery Event         |
-| ✔️     | Leveling                     |
 | ⚠️     | Learn Custom Skill           | Season 2.x and 3.x Orb tree not implemented. Job training not implemented.
 | ⚠️     | Learn Core Skill             | Season 2.x and 3.x Orb tree not implemented. Job training not implemented.
 | ✔️     | Learn Augment                |
 | ✔️     | Lestania News                |
+| ✔️     | Leveling                     |
 | ✔️     | Login Bonus                  |
 | ❌     | Mail (Player)                |
 | ✔️     | Mail (System)                |
