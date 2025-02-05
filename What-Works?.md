@@ -42,6 +42,8 @@ More detailed information can be found in the [content tracker](https://github.c
 | ✔️     | Appraisal                    |
 | 🚧     | Area Rank                    | [PR #671](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/671)
 | ✔️     | Arisen Profile               |
+| ✅     | Bazaar                       |
+| ✔️     | Beauty Salon                 | Doesn't consume currency (free)
 | ✔️     | Character Creation           |
 | ✔️     | Crafting                     | Some recipes are unknown. Crafting is instant.
 | ⚠️     | Clan                         |
@@ -57,8 +59,10 @@ More detailed information can be found in the [content tracker](https://github.c
 | ✔️     | Equipment Crests             |
 | ❌     | Equipment Disassembly        |
 | ✔️     | Equipment Enhancement        |
-| ✔️     | Equipment Quality            |
+| ❌     | Equipment Extreme Synthesis  |
 | 🚧     | Equipment Presets            | [PR #590](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/590)
+| ✔️     | Equipment Quality            |
+| ❌     | Equipment Unlimit            |
 | 🚧     | Gacha                        | [PR #644](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/644)
 | ⚠️     | Gathering                    | A lot of empty spots outside starting area and inside dungeons. Missing behavior for time/weather.
 | ⚠️     | GP Courses                   | Implemented as server wide buff instead of per player
