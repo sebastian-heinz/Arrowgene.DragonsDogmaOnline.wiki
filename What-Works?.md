@@ -72,8 +72,8 @@ More detailed information can be found in the [content tracker](https://github.c
 | ✔️     | Learn Augment                |
 | ✔️     | Lestania News                |
 | ✔️     | Login Bonus                  |
-| ✔️     | Mail (System)                |
 | ❌     | Mail (Player)                |
+| ✔️     | Mail (System)                |
 | ❌     | Mandragora                   |
 | ✔️     | Moon                         |
 | ⚠️     | My Room                      |
