@@ -37,14 +37,17 @@ More detailed information can be found in the [content tracker](https://github.c
 
 | Status | Name                         | Comments    |
 |:------:|:-----------------------------|:------------|
-| ✔️     | Appraisal                    |
 | ❌     | Achievements                 |
+| ❌     | Adventure Guide              |
+| ✔️     | Appraisal                    |
 | 🚧     | Area Rank                    | [PR #671](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/671)
+| ✔️     | Arisen Profile               |
 | ✔️     | Character Creation           |
 | ✔️     | Crafting                     | Some recipes are unknown. Crafting is instant.
 | ⚠️     | Clan                         |
 | ⚠️     | Clan House                   |
 | ✔️     | Combat                       | Some desync issues in party occasionally
+| ✔️     | Community List (Friends)     |
 | ❌     | Contents Released            | All unlocks are of endgame player currently
 | ❌     | Dragon Abilities             |
 | ❌     | Emblem                       |
@@ -57,31 +60,43 @@ More detailed information can be found in the [content tracker](https://github.c
 | ✔️     | Equipment Quality            |
 | 🚧     | Equipment Presets            | [PR #590](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/590)
 | 🚧     | Gacha                        | [PR #644](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/644)
-| ⚠️     | Gathering                    | Lot's of empty spots outside starting area and inside dungeons
+| ⚠️     | Gathering                    | A lot of empty spots outside starting area and inside dungeons. Missing behavior for time/weather.
 | ⚠️     | GP Courses                   | Implemented as server wide buff instead of per player
 | ✔️     | Inventory Management         | Players start with all inventory slots unlocked
 | ❌     | Job Masters                  |
 | ❌     | Job Training                 |
+| ❌     | Large Delivery Event         |
 | ✔️     | Leveling                     |
 | ⚠️     | Learn Custom Skill           | Season 2.x and 3.x Orb tree not implemented. Job training not implemented.
 | ⚠️     | Learn Core Skill             | Season 2.x and 3.x Orb tree not implemented. Job training not implemented.
-| ✔️     | Learn Augment                | 
+| ✔️     | Learn Augment                |
+| ✔️     | Lestania News                |
+| ✔️     | Login Bonus                  |
+| ✔️     | Mail (System)                |
+| ❌     | Mail (Player)                |
 | ❌     | Mandragora                   |
+| ✔️     | Moon                         |
 | ⚠️     | My Room                      |
 | ⚠️     | Party                        |
 | ✔️     | Pawns (player)               |
 | ⚠️     | Pawns (hired)                |
 | ⚠️     | Pawn Rescue                  | Mechanic works but dungeon doesn't scale
 | ✔️     | Player Death                 | Weakness is lost on relog
+| ⚠️     | Player Search                | Doesn't consider search criteria (searches for everyone)
 | ❌     | Premium Shop                 |
 | ⚠️     | Quests                       |
 | ⚠️     | Quests in Party              |
+| ❌     | Quick Party                  |
+| ✔️     | Recruitment Board            |
+| ❌     | Reward Mission               |
 | ✔️     | Season 1.x Orb Tree          | Some upgrades don't do anything
 | ❌     | Season 2.x Orb Tree          |
 | ❌     | Season 3.x Orb Tree          |
 | ✔️     | Shops                        |
 | ✔️     | Storage                      |
 | ✅     | Teleport (Rift Crystals)     |
+| ✅     | Tutorial (Menu)              | Need latest translation pack for it to be useful
+| ✔️     | Weather                      |
 
 ## Quests
 
