@@ -68,6 +68,7 @@ More detailed information can be found in the [content tracker](https://github.c
 | ⚠️     | GP Courses                   | Implemented as server wide buff instead of per player
 | ✔️     | Inventory Management         | Players start with all inventory slots unlocked
 | ❌     | Job Masters                  |
+| ✔️     | Job Points                   |
 | ❌     | Job Training                 |
 | ❌     | Large Delivery Event         |
 | ⚠️     | Learn Custom Skill           | Season 2.x and 3.x Orb tree not implemented. Job training not implemented.
@@ -85,6 +86,7 @@ More detailed information can be found in the [content tracker](https://github.c
 | ✔️     | Pawns (player)               |
 | ⚠️     | Pawns (hired)                |
 | ⚠️     | Pawn Rescue                  | Mechanic works but dungeon doesn't scale
+| ✔️     | Play Points                  |
 | ✔️     | Player Death                 | Weakness is lost on relog
 | ⚠️     | Player Search                | Doesn't consider search criteria (searches for everyone)
 | ❌     | Premium Shop                 |
@@ -101,6 +103,7 @@ More detailed information can be found in the [content tracker](https://github.c
 | ✔️     | Storage                      |
 | ✅     | Teleport (Rift Crystals)     |
 | ✅     | Tutorial (Menu)              | Need latest translation pack for it to be useful
+| ✅     | Wallet                       |
 | ✔️     | Weather                      |
 
 ## Quests
