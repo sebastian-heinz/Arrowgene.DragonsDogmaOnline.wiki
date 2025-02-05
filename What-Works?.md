@@ -113,5 +113,6 @@ More detailed information can be found in the [content tracker](https://github.c
 | ⚠️    | Epitaph Road                  | [Epitaph Road Tracker #683](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/issues/683)
 | ⚠️    | Extreme Missions (EXM)        | System works, but only a handful of quests are implemented
 | ❌    | Grand Missions                | Replaced by EXM, but client files seem to exist still
+| ❔     | Rusted Weapons                |
 | ❌    | War Mission                   |
 
