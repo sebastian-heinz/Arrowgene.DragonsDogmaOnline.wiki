@@ -48,6 +48,8 @@ More detailed information can be found in the [content tracker](https://github.c
 | ❌     | Contents Released            | All unlocks are of endgame player currently
 | ❌     | Dragon Abilities             |
 | ❌     | Emblem                       |
+| ⚠️     | Enemy Drops                  |
+| ⚠️     | Enemy Spawn                  |
 | ✔️     | Equipment Color              |
 | ✔️     | Equipment Crests             |
 | ❌     | Equipment Disassembly        |
@@ -55,6 +57,7 @@ More detailed information can be found in the [content tracker](https://github.c
 | ✔️     | Equipment Quality            |
 | 🚧     | Equipment Presets            | [PR #590](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/590)
 | 🚧     | Gacha                        | [PR #644](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/644)
+| ⚠️     | Gathering                    | Lot's of empty spots outside starting area and inside dungeons
 | ⚠️     | GP Courses                   | Implemented as server wide buff instead of per player
 | ✔️     | Inventory Management         | Players start with all inventory slots unlocked
 | ❌     | Job Masters                  |
