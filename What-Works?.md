@@ -79,7 +79,7 @@ More detailed information can be found in the [content tracker](https://github.c
 | ❌     | Mail (Player)                |
 | ✔️     | Mail (System)                |
 | ❌     | Mandragora                   |
-| ✔️     | Moon                         |
+| ✔️     | Moon Phases                  |
 | ⚠️     | My Room                      |
 | ⚠️     | Party                        |
 | ✔️     | Pawns (player)               |
