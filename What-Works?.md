@@ -37,7 +37,7 @@ More detailed information can be found in the [content tracker](https://github.c
 
 | Status | Name                         | Comments    |
 |:------:|:-----------------------------|:------------|
-| ❌     | Achievements                 |
+| ❌     | Achievements                 | (incl. rewards like furniture recipes)
 | ❌     | Adventure Guide              |
 | ✔️     | Appraisal                    |
 | 🚧     | Area Rank                    | [PR #671](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/671)
@@ -46,7 +46,7 @@ More detailed information can be found in the [content tracker](https://github.c
 | ✔️     | Beauty Salon                 | Doesn't consume currency (free)
 | ✔️     | Character Creation           |
 | ✔️     | Crafting                     | Some recipes are unknown. Crafting is instant.
-| ⚠️     | Clan                         |
+| ⚠️     | Clan                         | 
 | ⚠️     | Clan House                   |
 | ✔️     | Combat                       | Some desync issues in party occasionally
 | ✔️     | Community List (Friends)     |
@@ -57,7 +57,7 @@ More detailed information can be found in the [content tracker](https://github.c
 | ⚠️     | Enemy Spawn                  |
 | ✔️     | Equipment Color              |
 | ✔️     | Equipment Crests             |
-| ❌     | Equipment Disassembly        |
+| ❌     | Equipment Disassembly        | "武具の資源分解", Armor, Special Armament, Dragon Armament
 | ✔️     | Equipment Enhancement        |
 | ❌     | Equipment Extreme Synthesis  |
 | 🚧     | Equipment Presets            | [PR #590](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/590)
@@ -79,9 +79,9 @@ More detailed information can be found in the [content tracker](https://github.c
 | ✔️     | Login Bonus                  |
 | ❌     | Mail (Player)                |
 | ✔️     | Mail (System)                |
-| ❌     | Mandragora                   |
+| ❌     | Mandragora                   | [WIP PR #521](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/521)
 | ✔️     | Moon Phases                  |
-| ⚠️     | My Room                      |
+| ⚠️     | My Room                      | (incl. placing furniture or visiting other rooms)
 | ⚠️     | Party                        |
 | ✔️     | Pawns (player)               |
 | ⚠️     | Pawns (hired)                |
