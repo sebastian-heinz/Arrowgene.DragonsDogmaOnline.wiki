@@ -94,6 +94,7 @@ More detailed information can be found in the [content tracker](https://github.c
 | ⚠️     | Quests in Party              |
 | ❌     | Quick Party                  |
 | ✔️     | Recruitment Board            |
+| ✔️     | Reward Box                   | All quest clears count as first clear
 | ❌     | Reward Mission               |
 | ✅     | Revival Power                |
 | ✔️     | Season 1.x Orb Tree          | Some upgrades don't do anything
