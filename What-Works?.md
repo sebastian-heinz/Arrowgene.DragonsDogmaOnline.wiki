@@ -102,7 +102,7 @@ More detailed information can be found in the [content tracker](https://github.c
 | ❌     | Season 3.x Orb Tree          |
 | ✔️     | Shops                        |
 | ✔️     | Storage                      |
-| ✅     | Teleport (Rift Crystals)     |
+| ✔️     | Teleport (Rift Crystals)     |
 | ✅     | Tutorial (Menu)              | Need latest translation pack for it to be useful
 | ✅     | Wallet                       |
 | ✔️     | Weather                      |
