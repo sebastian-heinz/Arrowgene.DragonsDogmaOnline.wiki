@@ -40,7 +40,7 @@ More detailed information can be found in the [content tracker](https://github.c
 | ❌     | Achievements                 | (incl. rewards like furniture recipes)
 | ❌     | Adventure Guide              |
 | ✔️     | Appraisal                    |
-| 🚧     | Area Rank                    | [PR #671](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/671)
+| ⚠️     | Area Rank                    | Season 1.x areas implemented and working season 2 and 3 areas all unlocked by default
 | ✔️     | Arisen Profile               |
 | ✅     | Bazaar                       |
 | ✔️     | Beauty Salon                 | Doesn't consume currency (free)
@@ -83,9 +83,10 @@ More detailed information can be found in the [content tracker](https://github.c
 | ✔️     | Moon Phases                  |
 | ⚠️     | My Room                      | (incl. placing furniture or visiting other rooms)
 | ⚠️     | Party                        |
+| ⚠️     | Pawns (partner)              | Can be assigned, likability can be gained, rewards other than achievements and recipes available.
 | ✔️     | Pawns (player)               |
 | ⚠️     | Pawns (hired)                |
-| ⚠️     | Pawn Rescue                  | Mechanic works but dungeon doesn't scale
+| ✔️     | Pawn Rescue                  | Dungeon scales based on the pawn owners level
 | ✔️     | Play Points                  |
 | ✔️     | Player Death                 | Weakness is lost on relog
 | ⚠️     | Player Search                | Doesn't consider search criteria (searches for everyone)
