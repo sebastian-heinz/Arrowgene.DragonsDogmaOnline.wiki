@@ -1,0 +1,1 @@
+This page details world quests for the different regions in the game
