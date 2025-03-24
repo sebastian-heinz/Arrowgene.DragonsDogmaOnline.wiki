@@ -44,6 +44,7 @@ More detailed information can be found in the [content tracker](https://github.c
 | ✔️     | Arisen Profile               |
 | ✅     | Bazaar                       |
 | ✔️     | Beauty Salon                 | Doesn't consume currency (free)
+| ⚠️     | Caution Spot Enemies         | Season 1 spots implemented, season 2 and 3 are not.
 | ✔️     | Character Creation           |
 | ✔️     | Crafting                     | Some recipes are unknown. Crafting is instant.
 | ⚠️     | Clan                         | 
