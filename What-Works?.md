@@ -37,8 +37,8 @@ More detailed information can be found in the [content tracker](https://github.c
 
 | Status | Name                         | Comments    |
 |:------:|:-----------------------------|:------------|
-| ❌     | Achievements                 | (incl. rewards like furniture recipes)
-| ❌     | Adventure Guide              |
+| ⚠️     | Achievements                 | (incl. rewards like furniture recipes)
+| ⚠️     | Adventure Guide              |
 | ✔️     | Appraisal                    |
 | ⚠️     | Area Rank                    | Season 1.x areas implemented and working season 2 and 3 areas all unlocked by default
 | ✔️     | Arisen Profile               |
@@ -51,7 +51,7 @@ More detailed information can be found in the [content tracker](https://github.c
 | ⚠️     | Clan House                   |
 | ✔️     | Combat                       | Some desync issues in party occasionally
 | ✔️     | Community List (Friends)     |
-| ❌     | Contents Released (Unlocks)  | All unlocks are of endgame player currently
+| ⚠️     | Contents Released (Unlocks)  | Some unlocks are of endgame player currently
 | ❌     | Dragon Abilities             |
 | ❌     | Emblem                       |
 | ⚠️     | Enemy Drops                  |
@@ -63,14 +63,14 @@ More detailed information can be found in the [content tracker](https://github.c
 | ❌     | Equipment Extreme Synthesis  |
 | 🚧     | Equipment Presets            | [PR #590](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/590)
 | ✔️     | Equipment Quality            |
-| ❌     | Equipment Unlimit            |
+| ⚠️     | Equipment Unlimit            |
 | 🚧     | Gacha                        | [PR #644](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/644)
 | ⚠️     | Gathering                    | A lot of empty spots outside starting area and inside dungeons. Missing behavior for time/weather.
 | ⚠️     | GP Courses                   | Implemented as server wide buff instead of per player
 | ✔️     | Inventory Management         | Players start with all inventory slots unlocked
-| ❌     | Job Masters                  |
+| ✔️     | Job Masters                  |
 | ✔️     | Job Points                   |
-| ❌     | Job Training                 |
+| ⚠️     | Job Training                 |
 | ❌     | Large Delivery Event         |
 | ⚠️     | Learn Custom Skill           | Season 2.x and 3.x Orb tree not implemented. Job training not implemented.
 | ⚠️     | Learn Core Skill             | Season 2.x and 3.x Orb tree not implemented. Job training not implemented.
@@ -100,7 +100,7 @@ More detailed information can be found in the [content tracker](https://github.c
 | ❌     | Reward Mission               |
 | ✅     | Revival Power                |
 | ✔️     | Season 1.x Orb Tree          | Some upgrades don't do anything
-| ❌     | Season 2.x Orb Tree          |
+| ✔️     | Season 2.x Orb Tree          |
 | ❌     | Season 3.x Orb Tree          |
 | ✔️     | Shops                        |
 | ✔️     | Storage                      |
