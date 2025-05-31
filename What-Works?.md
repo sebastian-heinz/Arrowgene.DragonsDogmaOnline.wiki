@@ -128,7 +128,7 @@ More detailed information can be found in the [content tracker](https://github.c
 | ⚠️     | Seasonal Events              | Implemented as personal quests but are a bit wonky
 | ❌     | Substory Quests              |
 | ❔      | Time Limited Quests          | Might be proper category for "Seasonal Events"?
-| ❌     | Tutorial Quests              |
+| ⚠️     | Tutorial Quests              | Some quests get bugged and need a relog
 | 🚧     | Wild Hunt Quests             | Can be defined and completed but unique systems not implemented
 | ❌     | World Manage Quests          | Special Quests which control world state (currently world state is of endgame player)
 
