@@ -115,7 +115,7 @@ More detailed information can be found in the [content tracker](https://github.c
 |:------:|:-----------------------------|:------------|
 | ✔️     | Clan Board Quests            |
 | ❌     | Pawn Expeditions             |
-| ❔      | Personal Quests              | System exists but few are implemented
+| ✔️     | Personal Quests              |
 | ✔️     | Season 1.x Main story Quests |
 | ✔️     | Season 2.x Main Story Quests |
 | ❌     | Season 3.x Main Story Quests |
