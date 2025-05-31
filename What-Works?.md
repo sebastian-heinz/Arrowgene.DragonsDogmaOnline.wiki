@@ -53,12 +53,12 @@ More detailed information can be found in the [content tracker](https://github.c
 | ✔️     | Community List (Friends)     |
 | ⚠️     | Contents Released (Unlocks)  | Some unlocks are of endgame player currently
 | ❌     | Dragon Abilities             |
-| ❌     | Emblem                       |
+| ⚠️     | Emblem                       |
 | ⚠️     | Enemy Drops                  |
 | ⚠️     | Enemy Spawn                  |
 | ✔️     | Equipment Color              |
 | ✔️     | Equipment Crests             |
-| ❌     | Equipment Disassembly        | "武具の資源分解", Armor, Special Armament, Dragon Armament
+| ✔️     | Equipment Disassembly        | "武具の資源分解", Armor, Special Armament, Dragon Armament
 | ✔️     | Equipment Enhancement        |
 | ❌     | Equipment Extreme Synthesis  |
 | 🚧     | Equipment Presets            | [PR #590](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/pull/590)
