@@ -101,7 +101,7 @@ More detailed information can be found in the [content tracker](https://github.c
 | ✅     | Revival Power                |
 | ✔️     | Season 1.x Orb Tree          | Some upgrades don't do anything
 | ✔️     | Season 2.x Orb Tree          |
-| ❌     | Season 3.x Orb Tree          |
+| ⚠️     | Season 3.x Orb Tree          | Season 3.0 and 3.1 implemented
 | ✔️     | Shops                        |
 | ✔️     | Storage                      |
 | ✔️     | Teleport (Rift Crystals)     |
@@ -118,16 +118,16 @@ More detailed information can be found in the [content tracker](https://github.c
 | ✔️     | Personal Quests              |
 | ✔️     | Season 1.x Main story Quests |
 | ✔️     | Season 2.x Main Story Quests |
-| ❌     | Season 3.x Main Story Quests |
+| ⚠️     | Season 3.x Main Story Quests | Season 3.0 and 3.1 implemented
 | ⚠️     | Season 1.x World Quests      |
 | ⚠️     | Season 2.x World Quests      |
-| ❌     | Season 3.x World Quests      |
+| ⚠️     | Season 3.x World Quests      | Rathnite Foothills and Feryana Wilderness Implemented
 | ✔️     | Season 1.x Board Quests      | Rewards are not retail accurate
 | ✔️     | Season 2.x Board Quests      | Rewards are not retail accurate
-| ❌     | Season 3.x Board Quests      |
+| ⚠️     | Season 3.x Board Quests      | Season 3.0 and 3.1 implemented
 | ⚠️     | Seasonal Events              | Implemented as personal quests but are a bit wonky
 | ❌     | Substory Quests              |
-| ❔      | Time Limited Quests          | Might be proper category for "Seasonal Events"?
+| ❔     | Time Limited Quests          | Might be proper category for "Seasonal Events"?
 | ⚠️     | Tutorial Quests              | Some quests get bugged and need a relog
 | 🚧     | Wild Hunt Quests             | Can be defined and completed but unique systems not implemented
 | ❌     | World Manage Quests          | Special Quests which control world state (currently world state is of endgame player)
@@ -142,6 +142,6 @@ More detailed information can be found in the [content tracker](https://github.c
 | ⚠️    | Epitaph Road                  | [Epitaph Road Tracker #683](https://github.com/sebastian-heinz/Arrowgene.DragonsDogmaOnline/issues/683)
 | ⚠️    | Extreme Missions (EXM)        | System works, but only a handful of quests are implemented
 | ❌    | Grand Missions                | Replaced by EXM, but client files seem to exist still
-| ❔     | Rusted Weapons                |
+| ❔    | Rusted Weapons                |
 | ❌    | War Mission                   |
 
