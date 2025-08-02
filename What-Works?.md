@@ -70,10 +70,10 @@ More detailed information can be found in the [content tracker](https://github.c
 | ✔️     | Inventory Management         | Players start with all inventory slots unlocked
 | ✔️     | Job Masters                  |
 | ✔️     | Job Points                   |
-| ⚠️     | Job Training                 |
+| ⚠️     | Job Training                 | Needs a second pass, works but could be better.
 | ❌     | Large Delivery Event         |
-| ⚠️     | Learn Custom Skill           | Season 2.x and 3.x Orb tree not implemented. Job training not implemented.
-| ⚠️     | Learn Core Skill             | Season 2.x and 3.x Orb tree not implemented. Job training not implemented.
+| ⚠️     | Learn Custom Skill           | 3.x Orb tree not fully implemented.
+| ⚠️     | Learn Core Skill             | 3.x Orb tree not fully implemented.
 | ✔️     | Learn Augment                |
 | ✔️     | Lestania News                |
 | ✔️     | Leveling                     |
